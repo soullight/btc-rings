@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-01T08:00:01+00:00",
+ "ts": "2026-12-01T08:20:01+00:00",
  "ring_ath": 124728,
  "cycle": {
   "today": "2026-12-01",
@@ -51,23 +51,24 @@
   "leverage": "bitfinex",
   "chain": "rune (his own node)"
  },
- "price": 60687.94,
- "chg24h": 1.658,
- "vol24h": 26407.62961,
- "price_kraken": 60626.9,
- "price_spread_bps": 10.1,
- "longs": 90941,
- "shorts": 307,
+ "price": 60687.92,
+ "chg24h": 1.891,
+ "vol24h": 26285.32598,
+ "price_kraken": 60617.7,
+ "price_spread_bps": 11.6,
+ "longs": 90957,
+ "shorts": 304,
+ "funding_apr": 7.41,
  "fear": 12,
  "fear_label": "Extreme Fear",
- "mempool_tx": 1909,
- "mempool_mb": 0.59,
- "block": 978301,
+ "mempool_tx": 3192,
+ "mempool_mb": 1.08,
+ "block": 978303,
  "ibit": 32.92,
  "ibit_ratio": 0.00054245,
  "blood": {
   "ath": 124728,
-  "spot": 60625,
+  "spot": 60620,
   "days_out": -40,
   "methods": {
    "200w_ma": {
@@ -265,20 +266,12 @@
   "source": "engine2_plan.json (LOCKED 2026-08-07)"
  },
  "pct_from_ath": -51.3,
- "ls_ratio": 296,
+ "ls_ratio": 299,
  "long_share_pct": 99.7,
- "missing_required": [
-  "funding_apr"
- ],
+ "missing_required": [],
  "quality_issues": [],
- "data_quality": "INCOMPLETE",
+ "data_quality": "COMPLETE",
  "history": [
-  {
-   "ts": "2026-10-02T08:20:01+00:00",
-   "p": 86501.66,
-   "ls": 719.0,
-   "f": 72
-  },
   {
    "ts": "2026-10-02T08:40:01+00:00",
    "p": 86434.03,
@@ -26192,7 +26185,13 @@
    "p": 60687.94,
    "ls": 296.0,
    "f": 12
+  },
+  {
+   "ts": "2026-12-01T08:20:01+00:00",
+   "p": 60687.92,
+   "ls": 299.0,
+   "f": 12
   }
  ],
- "db_rows": 8327
+ "db_rows": 8328
 }
