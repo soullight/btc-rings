@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-03T17:20:01+00:00",
+ "ts": "2026-12-03T17:40:01+00:00",
  "ring_ath": 124728,
  "cycle": {
   "today": "2026-12-03",
@@ -51,24 +51,24 @@
   "leverage": "bitfinex",
   "chain": "rune (his own node)"
  },
- "price": 53950.02,
- "chg24h": -9.275,
- "vol24h": 102414.51986,
- "price_kraken": 53853.4,
- "price_spread_bps": 17.9,
- "longs": 90877,
+ "price": 53274.58,
+ "chg24h": -10.507,
+ "vol24h": 103055.34145,
+ "price_kraken": 53209.6,
+ "price_spread_bps": 12.2,
+ "longs": 90881,
  "shorts": 476,
  "funding_apr": 10.6,
  "fear": 13,
  "fear_label": "Extreme Fear",
- "mempool_tx": 3146,
- "mempool_mb": 1.61,
- "block": 978649,
- "ibit": 30.49,
- "ibit_ratio": 0.00056515,
+ "mempool_tx": 2776,
+ "mempool_mb": 1.42,
+ "block": 978651,
+ "ibit": 30.09,
+ "ibit_ratio": 0.00056481,
  "blood": {
   "ath": 124728,
-  "spot": 53891,
+  "spot": 53214,
   "days_out": -42,
   "methods": {
    "200w_ma": {
@@ -79,7 +79,7 @@
     ],
     "anchor": 68425,
     "est": [
-     54535,
+     54534,
      68691,
      44926
     ]
@@ -90,7 +90,7 @@
      1.043,
      0.68
     ],
-    "anchor": 66389,
+    "anchor": 66388,
     "est": [
      52911,
      69259,
@@ -151,7 +151,7 @@
    44926,
    45157,
    52911,
-   54535,
+   54534,
    55511,
    68691,
    69259
@@ -160,10 +160,10 @@
   "high": 69259,
   "p25": 29107,
   "median": 35074,
-  "p75": 54535,
+  "p75": 54534,
   "zone": [
    29107,
-   54535
+   54534
   ],
   "zone_pct": [
    -77,
@@ -173,79 +173,79 @@
  },
  "blood_zone": [
   29107,
-  54535
+  54534
  ],
  "in_blood_zone": true,
  "blood_zone_note": "the ZONE is derived; the LADDER is not - see engine2_plan.json",
  "ladder": [
   {
    "btc": 50000,
-   "ibit": 28.26,
+   "ibit": 28.24,
    "amount": 300000,
    "shares": 10608,
    "note": null,
    "pct_from_ath": -60,
-   "pct_from_here": -7.3,
+   "pct_from_here": -6.1,
    "hit": false
   },
   {
    "btc": 44000,
-   "ibit": 24.87,
+   "ibit": 24.85,
    "amount": 300000,
    "shares": 12053,
    "note": null,
    "pct_from_ath": -65,
-   "pct_from_here": -18.4,
+   "pct_from_here": -17.4,
    "hit": false
   },
   {
    "btc": 37400,
-   "ibit": 21.14,
+   "ibit": 21.12,
    "amount": 500000,
    "shares": 23641,
    "note": null,
    "pct_from_ath": -70,
-   "pct_from_here": -30.7,
+   "pct_from_here": -29.8,
    "hit": false
   },
   {
    "btc": 34478,
-   "ibit": 19.49,
+   "ibit": 19.47,
    "amount": 500000,
    "shares": 25641,
    "note": "his existing order",
    "pct_from_ath": -72,
-   "pct_from_here": -36.1,
+   "pct_from_here": -35.3,
    "hit": false
   },
   {
    "btc": 31200,
-   "ibit": 17.63,
+   "ibit": 17.62,
    "amount": 500000,
    "shares": 28329,
    "note": "ring base target",
    "pct_from_ath": -75,
-   "pct_from_here": -42.2,
+   "pct_from_here": -41.4,
    "hit": false
   },
   {
    "btc": 28000,
-   "ibit": 15.82,
+   "ibit": 15.81,
    "amount": 400000,
    "shares": 25253,
    "note": null,
    "pct_from_ath": -78,
-   "pct_from_here": -48.1,
+   "pct_from_here": -47.4,
    "hit": false
   },
   {
    "btc": 25000,
-   "ibit": 14.13,
+   "ibit": 14.12,
    "amount": 300000,
    "shares": 21216,
    "note": null,
    "pct_from_ath": -80,
-   "pct_from_here": -53.7,
+   "pct_from_here": -53.1,
    "hit": false
   },
   {
@@ -255,7 +255,7 @@
    "shares": 16077,
    "note": null,
    "pct_from_ath": -82,
-   "pct_from_here": -59.2,
+   "pct_from_here": -58.7,
    "hit": false
   }
  ],
@@ -265,19 +265,13 @@
   "sell_target": 249456,
   "source": "engine2_plan.json (LOCKED 2026-08-07)"
  },
- "pct_from_ath": -56.7,
+ "pct_from_ath": -57.3,
  "ls_ratio": 191,
  "long_share_pct": 99.5,
  "missing_required": [],
  "quality_issues": [],
  "data_quality": "COMPLETE",
  "history": [
-  {
-   "ts": "2026-10-04T17:40:01+00:00",
-   "p": 85341.16,
-   "ls": 586.0,
-   "f": 65
-  },
   {
    "ts": "2026-10-04T18:00:01+00:00",
    "p": 85319.54,
@@ -26191,7 +26185,13 @@
    "p": 53950.02,
    "ls": 191.0,
    "f": 13
+  },
+  {
+   "ts": "2026-12-03T17:40:01+00:00",
+   "p": 53274.58,
+   "ls": 191.0,
+   "f": 13
   }
  ],
- "db_rows": 8499
+ "db_rows": 8500
 }
