@@ -356,7 +356,20 @@ async function _coinbaseHistory(count){
   }
   return [...map.values()].filter(x=>x.price>0).sort((a,b)=>a.date-b.date);
 }
+// ── v2 (2026-12-06, Capital Signal): same-origin canonical daily closes first, Coinbase only for the recent tail (see rings_v2.html) ──
+async function _mergedBTCc(){
+  let loc=[]; try{
+    const c=new AbortController(),t=setTimeout(()=>c.abort(),8000);
+    const r=await fetch('btc_daily.json?'+Math.floor(Date.now()/600000),{signal:c.signal}); clearTimeout(t);
+    if(r.ok){const j=await r.json(); loc=Object.keys(j).map(Number).sort((a,b)=>a-b).map(k=>({date:new Date(k*1000),price:+j[k]})).filter(x=>x.price>0);}
+  }catch(e){}
+  if(loc.length<1000)return null;
+  let tail=[]; try{tail=await _coinbaseHistory(300);}catch(e){}
+  const m=new Map(loc.map(x=>[+x.date,x])); for(const t of tail)m.set(+t.date,t);
+  return {data:[...m.values()].sort((a,b)=>a.date-b.date),source:tail.length?'Canonical daily + Coinbase':'Canonical daily'};
+}
 async function fetchBTCData() {
+  try { const mm=await _mergedBTCc(); if(mm)return mm; } catch(e){}
   try {
     const d = await _coinbaseHistory(2000);
     if (d.length > 100) return {data:d, source:"Coinbase"};

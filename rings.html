@@ -178,7 +178,22 @@ async function _coinbaseBTC(count){
   return out.filter(x=>{const k=+x.date;if(seen.has(k))return false;seen.add(k);return true;})
     .filter(x=>x.price>0).sort((a,b)=>a.date-b.date);
 }
+// ── v2 (2026-12-06, Capital Signal): same-origin canonical daily closes first, Coinbase only for the recent tail ──
+// Why: the page needed ~7 sequential Coinbase calls from the viewer's browser (+ CoinGecko/CryptoCompare/Binance fallbacks that now
+// return 401/401/451), so any Coinbase hiccup or rate-limit left it on LOADING / "No data". btc_daily.json = Nevada canonical daily closes, pushed with the feed.
+async function _localDaily(){
+  try{const j=await apiFetch('btc_daily.json?'+Math.floor(Date.now()/600000),8000);
+    const ks=Object.keys(j).map(Number).sort((a,b)=>a-b);
+    return ks.map(k=>({date:new Date(k*1000),price:+j[k]})).filter(x=>x.price>0);}catch(e){return [];}
+}
+async function _mergedBTC(){
+  const loc=await _localDaily(); if(loc.length<1000)return null;
+  let tail=[]; try{tail=await _coinbaseBTC(300);}catch(e){}
+  const m=new Map(loc.map(x=>[+x.date,x])); for(const t of tail)m.set(+t.date,t);
+  return {data:[...m.values()].sort((a,b)=>a.date-b.date),source:tail.length?'Canonical daily + Coinbase':'Canonical daily'};
+}
 async function fetchBTC(){
+  try{const mm=await _mergedBTC(); if(mm)return mm;}catch(e){}
   try{
     const d=await _coinbaseBTC(2000);
     if(d.length>100)return{data:d,source:"Coinbase"};
