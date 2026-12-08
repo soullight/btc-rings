@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-08T00:00:01+00:00",
+ "ts": "2026-12-08T00:20:01+00:00",
  "ring_ath": 124728,
  "cycle": {
   "today": "2026-12-08",
@@ -51,23 +51,24 @@
   "leverage": "bitfinex",
   "chain": "rune (his own node)"
  },
- "price": 47400.01,
- "chg24h": 2.134,
- "vol24h": 47591.81518,
- "price_kraken": 47376.5,
- "price_spread_bps": 5.0,
- "longs": 93898,
+ "price": 47412.79,
+ "chg24h": 1.92,
+ "vol24h": 47731.81273,
+ "price_kraken": 47344.3,
+ "price_spread_bps": 14.5,
+ "longs": 93899,
  "shorts": 552,
+ "funding_apr": 0.16,
  "fear": 7,
  "fear_label": "Extreme Fear",
- "mempool_tx": 1061,
- "mempool_mb": 0.36,
- "block": 979214,
+ "mempool_tx": 3079,
+ "mempool_mb": 0.92,
+ "block": 979215,
  "ibit": 26.96,
- "ibit_ratio": 0.00056878,
+ "ibit_ratio": 0.00056862,
  "blood": {
   "ath": 124728,
-  "spot": 47397,
+  "spot": 47401,
   "days_out": -47,
   "methods": {
    "200w_ma": {
@@ -179,7 +180,7 @@
  "ladder": [
   {
    "btc": 50000,
-   "ibit": 28.44,
+   "ibit": 28.43,
    "amount": 300000,
    "shares": 10608,
    "note": null,
@@ -189,7 +190,7 @@
   },
   {
    "btc": 44000,
-   "ibit": 25.03,
+   "ibit": 25.02,
    "amount": 300000,
    "shares": 12053,
    "note": null,
@@ -209,7 +210,7 @@
   },
   {
    "btc": 34478,
-   "ibit": 19.61,
+   "ibit": 19.6,
    "amount": 500000,
    "shares": 25641,
    "note": "his existing order",
@@ -219,7 +220,7 @@
   },
   {
    "btc": 31200,
-   "ibit": 17.75,
+   "ibit": 17.74,
    "amount": 500000,
    "shares": 28329,
    "note": "ring base target",
@@ -229,7 +230,7 @@
   },
   {
    "btc": 28000,
-   "ibit": 15.93,
+   "ibit": 15.92,
    "amount": 400000,
    "shares": 25253,
    "note": null,
@@ -267,18 +268,10 @@
  "pct_from_ath": -62.0,
  "ls_ratio": 170,
  "long_share_pct": 99.4,
- "missing_required": [
-  "funding_apr"
- ],
+ "missing_required": [],
  "quality_issues": [],
- "data_quality": "INCOMPLETE",
+ "data_quality": "COMPLETE",
  "history": [
-  {
-   "ts": "2026-10-09T00:20:01+00:00",
-   "p": 81716.93,
-   "ls": 429.0,
-   "f": 59
-  },
   {
    "ts": "2026-10-09T00:40:01+00:00",
    "p": 81776.01,
@@ -26192,7 +26185,13 @@
    "p": 47400.01,
    "ls": 170.0,
    "f": 7
+  },
+  {
+   "ts": "2026-12-08T00:20:01+00:00",
+   "p": 47412.79,
+   "ls": 170.0,
+   "f": 7
   }
  ],
- "db_rows": 8807
+ "db_rows": 8808
 }
