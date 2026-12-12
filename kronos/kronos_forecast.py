@@ -82,7 +82,12 @@ def main():
                         "expected_return": a["expected_return"],
                         "volatility_amplification": a["volatility_amplification"],
                         "last_close": a["last_close"], "mean_target": a["mean_target"]})
-    hist_path.write_text(json.dumps(history[-2000:], indent=2))
+    # Retention must outlive the gate that reads this file. grade_recorded_history.py
+    # needs >=30 NON-OVERLAPPING 24h blocks, i.e. >=31 days of span. At 2000 rows and
+    # 8 assets hourly that capped the window at ~15 days (measured 2026-10-02, task
+    # 307): waiting ROLLED the window instead of growing it, so the gate was
+    # unreachable by construction. 12000 rows = ~62 days at 8 assets hourly.
+    hist_path.write_text(json.dumps(history[-12000:], indent=2))
 
     print(f"\n[forecast] wrote kronos_signals.json (+ per-asset) for {len(assets_out)} assets")
 

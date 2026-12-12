@@ -1,6 +1,6 @@
 <!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>The Trust Basket — where the blood actually is</title>
+<title>The Trust Basket — access reference, not a signal</title>
 <style>
 :root{--bg:#0A0B0E;--panel:#131519;--ink:#EDEBE4;--dim:#8B8981;--rule:#23262C;
  --blood:#C4382A;--gold:#D9A63C;--ok:#5FB98A;
@@ -34,47 +34,57 @@ h2{font-family:var(--serif);font-size:1.15rem;margin:34px 0 6px}
 .foot a{color:var(--gold)}
 </style></head><body><div class="wrap">
 <div class="head"><h1>The Trust Basket</h1><div class="date" id="d">—</div></div>
+<div class="note" style="border-left-color:var(--blood);margin:18px 0 4px">
+<b>This page is an ACCESS REFERENCE. It is not a signal and nothing here may be sized on.</b><br>
+The NAV discount/premium class was <b>refuted</b> on 2026-08-26 (<code>NAV_DISCOUNT_VALIDATION.json</code>
+V1–V5): across 8 vehicles the spread carries no coherent forward information about the coin once the
+coin's own price level is controlled for, and the one apparently-significant result had a
+<b>backwards sign</b>. Where creation/redemption arbitrage exists the discount is already ≈0; where a
+wide discount survives, it survives on a near-untradeable tape — a thin print, not a crowd.
+<br><br>The one question this basket is still kept for is <b>access</b>: the tax-deferred pocket cannot
+hold spot, so a listed vehicle is a rail. Pick a rail on <b>liquidity and cost</b> — never on the
+discount. <b>⚠️ This page does not yet show the number that decides that</b> (median dollar volume
+per day). Until it does, a row here is an inventory entry, not a candidate.
+</div>
 <p class="lede">Where each Grayscale trust sits <b>between its own floor and its own high</b>.
-Left edge is the floor — that is where blood is. Right edge is the high — that is where a thing
-has already run. Nothing here is a NAV discount; see the note at the bottom.</p>
-<div class="legend"><span>◀ floor · blood</span><span>high · already run ▶</span></div>
+Left edge is the floor, right edge is the high. This is a range position and nothing more — a trust
+can sit at its floor and be both expensive and untradeable.</p>
+<div class="legend"><span>◀ floor</span><span>high ▶</span></div>
 <div id="rows"></div>
-<h2>True NAV premium / discount</h2>
-<p class="lede" style="margin:6px 0 4px">This is the number the report above could never give you:
-<b>market price against the assets each trust actually holds</b>. Holdings and share counts come
-from each trust's own 10-Q; the discount is price &divide; (holdings-per-share &times; spot) &minus; 1.
-Negative means you buy a dollar of coin for less than a dollar.</p>
-<div class="legend"><span>&#9664; discount &middot; cheap</span><span>premium &middot; overpaying &#9654;</span></div>
+<h2>Price vs last filed holdings <span style="font-family:var(--mono);font-size:11px;color:var(--dim)">— REFUTED AS A SIGNAL</span></h2>
+<p class="lede" style="margin:6px 0 4px">Market price against the assets each trust held <b>at its last
+10-Q</b>, revalued at a live coin price: price &divide; (holdings-per-share &times; spot) &minus; 1.
+<b>Read this as bookkeeping, not as cheapness.</b> A negative number does not mean you buy a dollar of
+coin for less than a dollar — it is mostly a record of how far the coin has moved since the filing,
+and it predicts nothing about the coin. Rows are drawn in one neutral colour on purpose.</p>
+<div class="legend"><span>&#9664; below last filing</span><span>above last filing &#9654;</span></div>
 <div id="nav"></div>
-<div class="note" style="border-left-color:var(--blood)">
-<b>Two of these are traps.</b> GLNK and GXLM trade at <b>+74%</b> and <b>+69%</b> over the Chainlink
-and Stellar they hold &mdash; pay $1.74 for a dollar of LINK. Both sit at 0&ndash;2% on the range
-chart above, indistinguishable from the genuinely beaten-down names. Range position and value are
-different questions and the first one cannot answer the second.<br><br>
-<b>BCHG and LTCN each did a 7.5:1 share split.</b> Using the balance-sheet share count instead of
-the current one reports them at &minus;88%, which is not real &mdash; no Grayscale trust has ever
-traded below ETHE's record &minus;59%. Corrected here against post-split shares.
-</div>
-<div class="note">
-<b>What a discount is worth.</b> $100,000 into ETCG buys about <b>$149,000</b> of Ethereum Classic.
-Against that, every trust charges <b>2.5%/yr</b> and the coin-per-share shrinks accordingly &mdash;
-a 33% discount is roughly 13 years of fee, a 6% discount about two. The discount closes for real
-only if the trust converts to an ETF, which is what GBTC did in January 2024 and what ZCSH has
-filed to do on NYSE Arca.
-</div>
+<div class="note" style="border-left-color:var(--blood)" id="navnote"></div>
 <h2>ZCSH — 30 days</h2>
 <canvas id="z" width="1600" height="220" style="width:100%;height:150px;display:block;
  background:var(--panel);border:1px solid var(--rule);border-radius:6px;margin-top:10px"></canvas>
 <div class="note" id="zn"></div>
 <div class="note" style="border-left-color:var(--gold)">
-<b>What this is NOT.</b> The source column is named <code>premium_discount_pct</code>, but it is
-not a NAV premium or discount — it is price as a percentage of the trust's own high. The
-companion <code>nav</code> column holds an old high, not net asset value (FILG: price $1.22,
-"NAV" $395). A real NAV discount — buying the trust below the assets it holds — is
-<b>not currently measured anywhere</b>. Treat this page as range position only.
+<b>The two charts answer different questions, and neither answers "what should I buy".</b> The top
+chart is <code>pos</code> &mdash; price between the trust's own all-time low and all-time high. It is
+<b>not</b> a NAV premium or discount and cannot become one; a trust can sit at its floor and still be
+expensive. The bottom chart is price against the last filed holdings. Read them separately, and read
+both as state.
+</div>
+<div class="note" style="border-left-color:var(--dim)">
+<b>What this page is kept for.</b> One unrefuted fact survives the kill: part of the capital is in
+tax-deferred accounts that <b>cannot hold spot</b>, so a listed vehicle is the only rail into some
+coins. That is a vehicle-selection and execution-cost question, and it was never tested here.
+Selecting on it needs <b>median dollar volume per day</b> and the annual fee &mdash; not the discount.
+The measured tape is thin enough to matter: several of these names trade under $200K a day.
+Until those columns exist, treat this page as an inventory of rails, nothing more.
 </div>
 <div class="foot">
-Floor/high position from grayscale_trust_snapshots, collected daily 08:00 MST since 2026-02-21.
+Range position: <code>refresh_trusts.py</code> &larr; Yahoo Finance chart v8 (exchange tape).<br>
+NAV premium/discount: <code>refresh_nav_discounts.py</code> &larr; SEC EDGAR XBRL companyfacts
+(holdings + shares) &times; Coinbase spot (coin) &times; Yahoo (trust price),
+checked by <code>verify_nav_discounts.py</code> against each issuer's filed NAV per share.<br>
+Both files are machine-generated. Nothing on this page is hand-typed.
 State only — no recommendation, no target, no date.<br>
 Part of <a href="./">soullight.github.io/btc-rings</a>.
 </div></div>
@@ -105,18 +115,22 @@ fetch('./trusts.json?t='+Date.now()).then(r=>r.json()).then(D=>{
   x.fillText(h[0][0]+'  '+mn.toFixed(0)+'%',P,H-8);x.textAlign='right';
   x.fillText(h[h.length-1][0]+'  '+mx.toFixed(0)+'%',W-P,H-8);
   const first=v[0],last=v[v.length-1];
-  document.getElementById('zn').innerHTML='<b>ZCSH is the strongest thing in the basket, not the cheapest.</b> '+
-   'It has moved '+first.toFixed(0)+'% → '+last.toFixed(0)+'% of its floor-to-high range over these '+h.length+
-   ' readings, while most of the basket sits at 0–2%. The blood is in the trusts on the left of the chart above; '+
-   'ZCSH is where the blood already stopped.';
+  document.getElementById('zn').innerHTML='<b>ZCSH range position over '+h.length+' readings: '+
+   first.toFixed(0)+'% → '+last.toFixed(0)+'%</b>, while most of the basket sits at 0–2%. '+
+   'Stated as measured state only. This says nothing about what any of them does next, and the '+
+   'reading that the low ones are therefore the opportunity is exactly the refuted claim.';
  }
 });
 
-fetch('./nav_discounts.json?t='+Date.now()).then(r=>r.json()).then(R=>{
+fetch('./nav_discounts.json?t='+Date.now()).then(r=>r.json()).then(F=>{
  const h=document.getElementById('nav'); if(!h) return;
+ const R=F.rows;
  const mx=Math.max(...R.map(r=>Math.abs(r.disc)));
  R.forEach(r=>{const d=document.createElement('div');d.className='row';
-  const neg=r.disc<0, col=neg?'#5FB98A':(r.disc>20?'#C4382A':'#8B8981');
+  // ONE neutral colour, deliberately. Green-for-negative read as "cheap, buy this" on a
+  // number the scientist refuted (NAV_DISCOUNT_VALIDATION V1-V5) — and coloured ETCG green
+  // at -40% on a $65K/day tape nobody could exit. Colour is a recommendation; this has none.
+  const neg=r.disc<0, col='#8B8981';
   const w=Math.max(2,Math.abs(r.disc)/mx*50);
   d.innerHTML='<div class="tk">'+r.t+'</div>'+
    '<div class="px">$'+r.px.toFixed(2)+'</div>'+
@@ -124,5 +138,34 @@ fetch('./nav_discounts.json?t='+Date.now()).then(r=>r.json()).then(R=>{
    '<div class="fill" style="left:'+(neg?50-w:50)+'%;width:'+w+'%;background:'+col+'"></div></div>'+
    '<div class="pos" style="color:'+col+'">'+(r.disc>0?'+':'')+r.disc.toFixed(0)+'%</div>';
   h.appendChild(d)});
+
+ // Every sentence below is generated from the file, never typed. The version of
+ // this page dated 2026-08-21 hard-coded "GLNK +74%, GXLM +69%" and a 7.5:1 BCHG/
+ // LTCN share split; the first was a wrong share count and the second appears
+ // nowhere in the XBRL. Hand-typed numbers go stale silently. These cannot.
+ const n=document.getElementById('navnote'); if(!n) return;
+ const prem=R.filter(r=>r.disc>20).sort((a,b)=>b.disc-a.disc);
+ const lag=Math.max(...R.map(r=>r.days_since_filing_period));
+ const stale=R.filter(r=>r.days_since_filing_period>=120).map(r=>r.t);
+ let s='<b>What the number is made of.</b> Holdings and share counts come from each '+
+  'trust\'s own 10-Q; the coin price is live. So this is a <b>quarterly balance sheet '+
+  'revalued at a live price</b> &mdash; up to <b>'+lag+' days</b> of share creation, '+
+  'redemption and 2.5%/yr fee accrual are not in it. It is not a live NAV.';
+ if(stale.length) s+=' '+stale.join(' and ')+' are the furthest behind: their last '+
+  '10-Q still covers the quarter ended '+R.find(r=>r.t===stale[0]).filing_period+'.';
+ if(prem.length){
+  s+='<br><br><b>'+prem.map(r=>r.t+' +'+r.disc.toFixed(0)+'%').join(' and ')+'.</b> '+
+   'Trading above the last filed holdings. '+
+   prem.map(r=>r.t).join(' and ')+' also sit near the floor on the range chart above &mdash; '+
+   'range position and price-vs-holdings are different questions and the first cannot '+
+   'answer the second.';}
+ s+='<br><br><b>Not an opportunity ranking.</b> The sentence that used to stand here &mdash; '+
+  '"$100,000 into the widest discount buys about $X of coin" &mdash; was a sizing sentence '+
+  'built on a refuted number, and it is cut. A wide reading survives on a thin tape, so the '+
+  'coin it appears to buy cheaply is coin you may not be able to sell.';
+ s+='<br><br><span style="color:var(--dim)">Generated '+F.generated_at+' by '+
+  F.generator+'. Every row reconciles to the issuer\'s own filed NAV per share '+
+  '(verify_nav_discounts.py). Ruling: DECISIONS.md 2026-08-28 ALLOCATOR.</span>';
+ n.innerHTML=s;
 });
 </script></body></html>
