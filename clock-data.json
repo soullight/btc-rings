@@ -1,11 +1,11 @@
 {
- "ts": "2026-12-15T23:40:01+00:00",
+ "ts": "2026-12-16T00:00:01+00:00",
  "ring_ath": 124728,
  "cycle": {
-  "today": "2026-12-15",
-  "days_since_top": 435,
-  "days_since_halving": 970,
-  "days_since_low": 1485,
+  "today": "2026-12-16",
+  "days_since_top": 436,
+  "days_since_halving": 971,
+  "days_since_low": 1486,
   "pct_through_4yr": 66,
   "gaps": {
    "bottom_to_bottom": [
@@ -43,7 +43,7 @@
   "window_start": "2026-06-05",
   "window_end": "2026-11-20",
   "consensus": "2026-10-22",
-  "days_to_consensus": -54
+  "days_to_consensus": -55
  },
  "sources": {
   "price": "binance",
@@ -51,25 +51,25 @@
   "leverage": "bitfinex",
   "chain": "rune (his own node)"
  },
- "price": 44288.68,
- "chg24h": -3.013,
- "vol24h": 43118.99036,
- "price_kraken": 44219.5,
- "price_spread_bps": 15.6,
- "longs": 93343,
- "shorts": 177,
+ "price": 44290.4,
+ "chg24h": -3.167,
+ "vol24h": 43175.99822,
+ "price_kraken": 44238.6,
+ "price_spread_bps": 11.7,
+ "longs": 93345,
+ "shorts": 179,
  "funding_apr": 2.36,
- "fear": 5,
+ "fear": 6,
  "fear_label": "Extreme Fear",
- "mempool_tx": 1910,
- "mempool_mb": 0.51,
- "block": 980336,
+ "mempool_tx": 815,
+ "mempool_mb": 0.25,
+ "block": 980338,
  "ibit": 25.67,
- "ibit_ratio": 0.00057961,
+ "ibit_ratio": 0.00057958,
  "blood": {
   "ath": 124728,
-  "spot": 44225,
-  "days_out": -54,
+  "spot": 44224,
+  "days_out": -55,
   "methods": {
    "200w_ma": {
     "ratios": [
@@ -77,11 +77,11 @@
      1.004,
      0.657
     ],
-    "anchor": 68631,
+    "anchor": 68645,
     "est": [
-     54699,
-     68898,
-     45061
+     54710,
+     68912,
+     45071
     ]
    },
    "4y_mean": {
@@ -90,11 +90,11 @@
      1.043,
      0.68
     ],
-    "anchor": 66629,
+    "anchor": 66648,
     "est": [
-     53103,
-     69510,
-     45321
+     53118,
+     69530,
+     45334
     ]
    },
    "prev_top_multiple": {
@@ -148,22 +148,22 @@
    33307,
    34218,
    35074,
-   45061,
-   45321,
-   53103,
-   54699,
+   45071,
+   45334,
+   53118,
+   54710,
    55511,
-   68898,
-   69510
+   68912,
+   69530
   ],
   "low": 16239,
-  "high": 69510,
+  "high": 69530,
   "p25": 29107,
   "median": 35074,
-  "p75": 54699,
+  "p75": 54710,
   "zone": [
    29107,
-   54699
+   54710
   ],
   "zone_pct": [
    -77,
@@ -173,7 +173,7 @@
  },
  "blood_zone": [
   29107,
-  54699
+  54710
  ],
  "in_blood_zone": true,
  "blood_zone_note": "the ZONE is derived; the LADDER is not - see engine2_plan.json",
@@ -266,18 +266,12 @@
   "source": "engine2_plan.json (LOCKED 2026-08-07)"
  },
  "pct_from_ath": -64.5,
- "ls_ratio": 527,
+ "ls_ratio": 521,
  "long_share_pct": 99.8,
  "missing_required": [],
  "quality_issues": [],
  "data_quality": "COMPLETE",
  "history": [
-  {
-   "ts": "2026-10-17T00:00:01+00:00",
-   "p": 81615.91,
-   "ls": 329.0,
-   "f": 55
-  },
   {
    "ts": "2026-10-17T00:20:01+00:00",
    "p": 81592.44,
@@ -26191,7 +26185,13 @@
    "p": 44288.68,
    "ls": 527.0,
    "f": 5
+  },
+  {
+   "ts": "2026-12-16T00:00:01+00:00",
+   "p": 44290.4,
+   "ls": 521.0,
+   "f": 6
   }
  ],
- "db_rows": 9382
+ "db_rows": 9383
 }
