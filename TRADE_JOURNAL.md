@@ -191,6 +191,7 @@ Dual Momentum V2 gate is OPEN as of 06:00 today (20d +1.64%, 60d +12.87%). Posit
 | 2026-12-09 | WAIT → LEAN BUY | $50,572 | +25 | 0/3 | 20D cycle just troughed (day 4) · 60D cycle early (day 19 of ~59) · 60D troughs breaking lower | |
 | 2026-12-11 | LEAN BUY → WAIT | $46,692 | +0 | 0/3 | 60D cycle early (day 21 of ~59) · 60D troughs breaking lower · Late 4-year cycle | |
 | 2026-12-14 | WAIT → LEAN EXIT | $47,021 | -10 | 0/3 | 60D cycle early (day 24 of ~59) · 60D troughs breaking lower · Late 4-year cycle | |
+| 2026-12-20 | LEAN EXIT → LEAN BUY | $46,352 | +25 | 0/3 | 20D cycle just troughed (day 4) · 60D cycle early (day 15 of ~63) · 60D troughs breaking lower | |
 
 
 ## 2026-07-11 — SOLD 45,000 TRX → 14,894.08 USDT (SunSwap, TRC-20)
