@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-22T23:20:01+00:00",
+ "ts": "2026-12-22T23:40:01+00:00",
  "ring_ath": 124728,
  "cycle": {
   "today": "2026-12-22",
@@ -51,13 +51,13 @@
   "leverage": "bitfinex",
   "chain": "rune (his own node)"
  },
- "price": 48470.62,
- "chg24h": 7.568,
- "vol24h": 31927.93194,
- "price_kraken": 48406.9,
- "price_spread_bps": 13.2,
+ "price": 48023.58,
+ "chg24h": 6.756,
+ "vol24h": 32386.88302,
+ "price_kraken": 47961.3,
+ "price_spread_bps": 13.0,
  "longs": 93230,
- "shorts": 146,
+ "shorts": 140,
  "funding_apr": 4.26,
  "fear": 12,
  "fear_label": "Extreme Fear",
@@ -65,10 +65,10 @@
  "mempool_mb": 0.94,
  "block": 980825,
  "ibit": 26.59,
- "ibit_ratio": 0.00054858,
+ "ibit_ratio": 0.00055369,
  "blood": {
   "ath": 124728,
-  "spot": 48428,
+  "spot": 47954,
   "days_out": -61,
   "methods": {
    "200w_ma": {
@@ -77,7 +77,7 @@
      1.004,
      0.657
     ],
-    "anchor": 68739,
+    "anchor": 68738,
     "est": [
      54784,
      69006,
@@ -92,7 +92,7 @@
     ],
     "anchor": 66769,
     "est": [
-     53215,
+     53214,
      69656,
      45416
     ]
@@ -150,7 +150,7 @@
    35074,
    45132,
    45416,
-   53215,
+   53214,
    54784,
    55511,
    69006,
@@ -180,82 +180,82 @@
  "ladder": [
   {
    "btc": 50000,
-   "ibit": 27.43,
+   "ibit": 27.68,
    "amount": 300000,
    "shares": 10608,
    "note": null,
    "pct_from_ath": -60,
-   "pct_from_here": 3.2,
+   "pct_from_here": 4.1,
    "hit": true
   },
   {
    "btc": 44000,
-   "ibit": 24.14,
+   "ibit": 24.36,
    "amount": 300000,
    "shares": 12053,
    "note": null,
    "pct_from_ath": -65,
-   "pct_from_here": -9.2,
+   "pct_from_here": -8.4,
    "hit": false
   },
   {
    "btc": 37400,
-   "ibit": 20.52,
+   "ibit": 20.71,
    "amount": 500000,
    "shares": 23641,
    "note": null,
    "pct_from_ath": -70,
-   "pct_from_here": -22.8,
+   "pct_from_here": -22.1,
    "hit": false
   },
   {
    "btc": 34478,
-   "ibit": 18.91,
+   "ibit": 19.09,
    "amount": 500000,
    "shares": 25641,
    "note": "his existing order",
    "pct_from_ath": -72,
-   "pct_from_here": -28.9,
+   "pct_from_here": -28.2,
    "hit": false
   },
   {
    "btc": 31200,
-   "ibit": 17.12,
+   "ibit": 17.28,
    "amount": 500000,
    "shares": 28329,
    "note": "ring base target",
    "pct_from_ath": -75,
-   "pct_from_here": -35.6,
+   "pct_from_here": -35.0,
    "hit": false
   },
   {
    "btc": 28000,
-   "ibit": 15.36,
+   "ibit": 15.5,
    "amount": 400000,
    "shares": 25253,
    "note": null,
    "pct_from_ath": -78,
-   "pct_from_here": -42.2,
+   "pct_from_here": -41.7,
    "hit": false
   },
   {
    "btc": 25000,
-   "ibit": 13.71,
+   "ibit": 13.84,
    "amount": 300000,
    "shares": 21216,
    "note": null,
    "pct_from_ath": -80,
-   "pct_from_here": -48.4,
+   "pct_from_here": -47.9,
    "hit": false
   },
   {
    "btc": 22000,
-   "ibit": 12.07,
+   "ibit": 12.18,
    "amount": 200000,
    "shares": 16077,
    "note": null,
    "pct_from_ath": -82,
-   "pct_from_here": -54.6,
+   "pct_from_here": -54.2,
    "hit": false
   }
  ],
@@ -265,19 +265,13 @@
   "sell_target": 249456,
   "source": "engine2_plan.json (LOCKED 2026-08-07)"
  },
- "pct_from_ath": -61.1,
- "ls_ratio": 639,
- "long_share_pct": 99.8,
+ "pct_from_ath": -61.5,
+ "ls_ratio": 666,
+ "long_share_pct": 99.9,
  "missing_required": [],
  "quality_issues": [],
  "data_quality": "COMPLETE",
  "history": [
-  {
-   "ts": "2026-10-23T23:40:01+00:00",
-   "p": 80958.75,
-   "ls": 594.0,
-   "f": 50
-  },
   {
    "ts": "2026-10-24T00:00:01+00:00",
    "p": 81189.44,
@@ -26191,7 +26185,13 @@
    "p": 48470.62,
    "ls": 639.0,
    "f": 12
+  },
+  {
+   "ts": "2026-12-22T23:40:01+00:00",
+   "p": 48023.58,
+   "ls": 666.0,
+   "f": 12
   }
  ],
- "db_rows": 9885
+ "db_rows": 9886
 }
