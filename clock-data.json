@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-22T22:00:01+00:00",
+ "ts": "2026-12-22T22:20:02+00:00",
  "ring_ath": 124728,
  "cycle": {
   "today": "2026-12-22",
@@ -51,13 +51,13 @@
   "leverage": "bitfinex",
   "chain": "rune (his own node)"
  },
- "price": 48025.32,
- "chg24h": 6.915,
- "vol24h": 28008.13975,
- "price_kraken": 47989.1,
- "price_spread_bps": 7.5,
- "longs": 93266,
- "shorts": 124,
+ "price": 48957.49,
+ "chg24h": 8.766,
+ "vol24h": 29123.64858,
+ "price_kraken": 48919.0,
+ "price_spread_bps": 7.9,
+ "longs": 93268,
+ "shorts": 138,
  "funding_apr": 4.26,
  "fear": 12,
  "fear_label": "Extreme Fear",
@@ -65,10 +65,10 @@
  "mempool_mb": 0.94,
  "block": 980825,
  "ibit": 26.59,
- "ibit_ratio": 0.00055367,
+ "ibit_ratio": 0.00054312,
  "blood": {
   "ath": 124728,
-  "spot": 47969,
+  "spot": 48923,
   "days_out": -61,
   "methods": {
    "200w_ma": {
@@ -77,9 +77,9 @@
      1.004,
      0.657
     ],
-    "anchor": 68738,
+    "anchor": 68739,
     "est": [
-     54784,
+     54785,
      69006,
      45132
     ]
@@ -92,7 +92,7 @@
     ],
     "anchor": 66769,
     "est": [
-     53214,
+     53215,
      69656,
      45416
     ]
@@ -150,8 +150,8 @@
    35074,
    45132,
    45416,
-   53214,
-   54784,
+   53215,
+   54785,
    55511,
    69006,
    69656
@@ -160,10 +160,10 @@
   "high": 69656,
   "p25": 29107,
   "median": 35074,
-  "p75": 54784,
+  "p75": 54785,
   "zone": [
    29107,
-   54784
+   54785
   ],
   "zone_pct": [
    -77,
@@ -173,89 +173,89 @@
  },
  "blood_zone": [
   29107,
-  54784
+  54785
  ],
  "in_blood_zone": true,
  "blood_zone_note": "the ZONE is derived; the LADDER is not - see engine2_plan.json",
  "ladder": [
   {
    "btc": 50000,
-   "ibit": 27.68,
+   "ibit": 27.16,
    "amount": 300000,
    "shares": 10608,
    "note": null,
    "pct_from_ath": -60,
-   "pct_from_here": 4.1,
+   "pct_from_here": 2.1,
    "hit": true
   },
   {
    "btc": 44000,
-   "ibit": 24.36,
+   "ibit": 23.9,
    "amount": 300000,
    "shares": 12053,
    "note": null,
    "pct_from_ath": -65,
-   "pct_from_here": -8.4,
+   "pct_from_here": -10.1,
    "hit": false
   },
   {
    "btc": 37400,
-   "ibit": 20.71,
+   "ibit": 20.31,
    "amount": 500000,
    "shares": 23641,
    "note": null,
    "pct_from_ath": -70,
-   "pct_from_here": -22.1,
+   "pct_from_here": -23.6,
    "hit": false
   },
   {
    "btc": 34478,
-   "ibit": 19.09,
+   "ibit": 18.73,
    "amount": 500000,
    "shares": 25641,
    "note": "his existing order",
    "pct_from_ath": -72,
-   "pct_from_here": -28.2,
+   "pct_from_here": -29.6,
    "hit": false
   },
   {
    "btc": 31200,
-   "ibit": 17.27,
+   "ibit": 16.95,
    "amount": 500000,
    "shares": 28329,
    "note": "ring base target",
    "pct_from_ath": -75,
-   "pct_from_here": -35.0,
+   "pct_from_here": -36.3,
    "hit": false
   },
   {
    "btc": 28000,
-   "ibit": 15.5,
+   "ibit": 15.21,
    "amount": 400000,
    "shares": 25253,
    "note": null,
    "pct_from_ath": -78,
-   "pct_from_here": -41.7,
+   "pct_from_here": -42.8,
    "hit": false
   },
   {
    "btc": 25000,
-   "ibit": 13.84,
+   "ibit": 13.58,
    "amount": 300000,
    "shares": 21216,
    "note": null,
    "pct_from_ath": -80,
-   "pct_from_here": -47.9,
+   "pct_from_here": -48.9,
    "hit": false
   },
   {
    "btc": 22000,
-   "ibit": 12.18,
+   "ibit": 11.95,
    "amount": 200000,
    "shares": 16077,
    "note": null,
    "pct_from_ath": -82,
-   "pct_from_here": -54.2,
+   "pct_from_here": -55.1,
    "hit": false
   }
  ],
@@ -265,19 +265,13 @@
   "sell_target": 249456,
   "source": "engine2_plan.json (LOCKED 2026-08-07)"
  },
- "pct_from_ath": -61.5,
- "ls_ratio": 752,
+ "pct_from_ath": -60.7,
+ "ls_ratio": 676,
  "long_share_pct": 99.9,
  "missing_required": [],
  "quality_issues": [],
  "data_quality": "COMPLETE",
  "history": [
-  {
-   "ts": "2026-10-23T22:20:01+00:00",
-   "p": 81390.0,
-   "ls": 598.0,
-   "f": 50
-  },
   {
    "ts": "2026-10-23T22:40:01+00:00",
    "p": 81135.66,
@@ -26191,7 +26185,13 @@
    "p": 48025.32,
    "ls": 752.0,
    "f": 12
+  },
+  {
+   "ts": "2026-12-22T22:20:02+00:00",
+   "p": 48957.49,
+   "ls": 676.0,
+   "f": 12
   }
  ],
- "db_rows": 9881
+ "db_rows": 9882
 }
