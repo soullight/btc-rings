@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-22T07:40:01+00:00",
+ "ts": "2026-12-22T08:00:01+00:00",
  "ring_ath": 124728,
  "cycle": {
   "today": "2026-12-22",
@@ -51,24 +51,23 @@
   "leverage": "bitfinex",
   "chain": "rune (his own node)"
  },
- "price": 44947.12,
- "chg24h": -2.387,
- "vol24h": 23450.24944,
- "price_kraken": 44895.5,
- "price_spread_bps": 11.5,
- "longs": 93261,
+ "price": 44957.51,
+ "chg24h": -2.212,
+ "vol24h": 23461.67556,
+ "price_kraken": 44908.6,
+ "price_spread_bps": 10.9,
+ "longs": 93260,
  "shorts": 167,
- "funding_apr": 0,
  "fear": 12,
  "fear_label": "Extreme Fear",
  "mempool_tx": 3626,
  "mempool_mb": 0.94,
  "block": 980825,
  "ibit": 25.27,
- "ibit_ratio": 0.00056222,
+ "ibit_ratio": 0.00056209,
  "blood": {
   "ath": 124728,
-  "spot": 44896,
+  "spot": 44918,
   "days_out": -61,
   "methods": {
    "200w_ma": {
@@ -180,7 +179,7 @@
  "ladder": [
   {
    "btc": 50000,
-   "ibit": 28.11,
+   "ibit": 28.1,
    "amount": 300000,
    "shares": 10608,
    "note": null,
@@ -190,7 +189,7 @@
   },
   {
    "btc": 44000,
-   "ibit": 24.74,
+   "ibit": 24.73,
    "amount": 300000,
    "shares": 12053,
    "note": null,
@@ -200,7 +199,7 @@
   },
   {
    "btc": 37400,
-   "ibit": 21.03,
+   "ibit": 21.02,
    "amount": 500000,
    "shares": 23641,
    "note": null,
@@ -240,7 +239,7 @@
   },
   {
    "btc": 25000,
-   "ibit": 14.06,
+   "ibit": 14.05,
    "amount": 300000,
    "shares": 21216,
    "note": null,
@@ -268,16 +267,12 @@
  "pct_from_ath": -64.0,
  "ls_ratio": 558,
  "long_share_pct": 99.8,
- "missing_required": [],
+ "missing_required": [
+  "funding_apr"
+ ],
  "quality_issues": [],
- "data_quality": "COMPLETE",
+ "data_quality": "INCOMPLETE",
  "history": [
-  {
-   "ts": "2026-10-23T08:00:01+00:00",
-   "p": 81579.52,
-   "ls": 518.0,
-   "f": 50
-  },
   {
    "ts": "2026-10-23T08:20:01+00:00",
    "p": 81845.99,
@@ -26191,7 +26186,13 @@
    "p": 44947.12,
    "ls": 558.0,
    "f": 12
+  },
+  {
+   "ts": "2026-12-22T08:00:01+00:00",
+   "p": 44957.51,
+   "ls": 558.0,
+   "f": 12
   }
  ],
- "db_rows": 9838
+ "db_rows": 9839
 }
