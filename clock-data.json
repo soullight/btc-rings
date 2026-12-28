@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-28T00:00:01+00:00",
+ "ts": "2026-12-28T00:20:01+00:00",
  "ring_ath": 124728,
  "cycle": {
   "today": "2026-12-28",
@@ -51,20 +51,21 @@
   "leverage": "bitfinex",
   "chain": "FAIL"
  },
- "price": 49261.77,
- "chg24h": -0.163,
- "vol24h": 15198.57994,
- "price_kraken": 49243.1,
- "price_spread_bps": 3.8,
+ "price": 49256.07,
+ "chg24h": -0.363,
+ "vol24h": 15338.17955,
+ "price_kraken": 49228.6,
+ "price_spread_bps": 5.6,
  "longs": 93545,
- "shorts": 152,
+ "shorts": 151,
+ "funding_apr": 2.16,
  "fear": 13,
  "fear_label": "Extreme Fear",
  "ibit": 28.1,
- "ibit_ratio": 0.00057042,
+ "ibit_ratio": 0.00057049,
  "blood": {
   "ath": 124728,
-  "spot": 49224,
+  "spot": 49217,
   "days_out": -67,
   "methods": {
    "200w_ma": {
@@ -196,7 +197,7 @@
   },
   {
    "btc": 37400,
-   "ibit": 21.33,
+   "ibit": 21.34,
    "amount": 500000,
    "shares": 23641,
    "note": null,
@@ -241,7 +242,7 @@
    "shares": 21216,
    "note": null,
    "pct_from_ath": -80,
-   "pct_from_here": -49.3,
+   "pct_from_here": -49.2,
    "hit": false
   },
   {
@@ -262,22 +263,15 @@
   "source": "engine2_plan.json (LOCKED 2026-08-07)"
  },
  "pct_from_ath": -60.5,
- "ls_ratio": 615,
+ "ls_ratio": 620,
  "long_share_pct": 99.8,
  "missing_required": [
-  "funding_apr",
   "mempool_tx",
   "block"
  ],
  "quality_issues": [],
  "data_quality": "INCOMPLETE",
  "history": [
-  {
-   "ts": "2026-10-29T00:20:01+00:00",
-   "p": 81264.0,
-   "ls": 531.0,
-   "f": 51
-  },
   {
    "ts": "2026-10-29T00:40:01+00:00",
    "p": 81182.54,
@@ -26191,7 +26185,13 @@
    "p": 49261.77,
    "ls": 615.0,
    "f": 13
+  },
+  {
+   "ts": "2026-12-28T00:20:01+00:00",
+   "p": 49256.07,
+   "ls": 620.0,
+   "f": 13
   }
  ],
- "db_rows": 10247
+ "db_rows": 10248
 }
