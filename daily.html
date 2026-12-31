@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="DAILY">
+<title>⭐ DAILY · Lawrence</title>
+<style>
+  :root { --bg:#0a0a0f; --card:#14141d; --line:#26263a; --txt:#f2f2f5; --mut:#a7a7b8; --green:#00E676; --red:#FF1744; --gold:#FFD700; --blue:#4FC3F7; --amber:#ffb300; }
+  * { box-sizing:border-box; }
+  html,body { margin:0; background:var(--bg); color:var(--txt); font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif; font-size:20px; line-height:1.35; -webkit-text-size-adjust:100%; }
+  .wrap { max-width:1180px; margin:0 auto; padding:14px 14px 40px; }
+  header { display:flex; justify-content:space-between; align-items:baseline; gap:10px; flex-wrap:wrap; }
+  h1 { font-size:30px; margin:4px 0 10px; letter-spacing:.5px; }
+  .stamp { color:var(--mut); font-size:16px; }
+  .headline { background:var(--card); border:2px solid var(--line); border-radius:16px; padding:16px 18px; margin-bottom:14px; }
+  .headline .big { font-size:30px; font-weight:800; }
+  .headline .sub { font-size:21px; margin-top:6px; color:#dcdce6; }
+  h2 { font-size:24px; margin:22px 0 10px; letter-spacing:.5px; }
+  .grid { display:grid; grid-template-columns:1fr; gap:12px; }
+  @media (min-width:900px) { .grid.two { grid-template-columns: 1.05fr .95fr; } .grid.bots { grid-template-columns:1fr 1fr; } }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:14px 16px; }
+  .card h3 { margin:0 0 8px; font-size:21px; color:var(--mut); font-weight:700; letter-spacing:.4px; }
+  .kv { display:flex; justify-content:space-between; gap:12px; padding:7px 0; border-bottom:1px solid #1f1f2e; font-size:21px; }
+  .kv:last-child { border-bottom:0; }
+  .kv .k { color:#c9c9d6; }
+  .kv .v { font-weight:700; text-align:right; }
+  .big-num { font-size:44px; font-weight:800; line-height:1.05; }
+  .price-row { display:flex; align-items:baseline; gap:14px; flex-wrap:wrap; }
+  canvas { width:100%; height:auto; display:block; border-radius:12px; }
+  .pill { display:inline-block; padding:3px 12px; border-radius:999px; font-weight:800; font-size:19px; border:2px solid currentColor; }
+  .g { color:var(--green); } .r { color:var(--red); } .y { color:var(--amber); } .m { color:var(--mut); } .gold { color:var(--gold); } .b { color:var(--blue); }
+  .nc { color:var(--mut); font-style:italic; font-weight:600; }
+  .bot { display:flex; flex-direction:column; gap:4px; }
+  .bot .name { font-size:19px; color:var(--mut); font-weight:700; }
+  .bot .call { font-size:25px; font-weight:800; }
+  .bot .why { font-size:18px; color:#d0d0dc; }
+  .bot .src { font-size:15px; color:#85859a; }
+  ul.list { list-style:none; padding:0; margin:0; }
+  ul.list li { padding:10px 0; border-bottom:1px solid #1f1f2e; font-size:21px; display:flex; gap:12px; align-items:flex-start; }
+  ul.list li:last-child { border-bottom:0; }
+  ul.list li .tag { flex:0 0 auto; }
+  .small { font-size:16px; color:var(--mut); }
+  table { width:100%; border-collapse:collapse; font-size:20px; }
+  td, th { padding:6px 4px; border-bottom:1px solid #1f1f2e; text-align:right; }
+  td:first-child, th:first-child { text-align:left; }
+  th { color:var(--mut); font-size:16px; font-weight:700; }
+  a { color:var(--blue); }
+  .foot { margin-top:26px; font-size:15px; color:#7d7d90; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>⭐ DAILY</h1>
+    <div class="stamp" id="stamp">Loading…</div>
+  </header>
+
+  <div class="headline">
+    <div class="big" id="hl-main">Loading the rings…</div>
+    <div class="sub" id="hl-sub"></div>
+  </div>
+
+  <h2>⭕ THE RINGS</h2>
+  <div class="grid two">
+    <div class="card">
+      <canvas id="rings" width="900" height="900" aria-label="Bitcoin Rings"></canvas>
+      <div class="small" style="margin-top:6px">Same rings as <a href="https://soullight.github.io/btc-rings/rings-live.html" target="_blank" rel="noopener">Bitcoin Rings — Live</a>: log-scale circles. White = all-time high. Blood zone = 20–30% of ATH (−70% to −80%). Golden zone = 1.5× to 2.5× ATH. Live ring is green or red by Dual Momentum (20D/60D, 5-day confirm). · <a href="https://soullight.github.io/btc-rings/clock.html" target="_blank" rel="noopener">Cycle clock</a></div>
+    </div>
+    <div class="card">
+      <h3>WHERE WE ARE ON THE RING</h3>
+      <div class="kv"><span class="k">Live price</span><span class="v" id="r-price">…</span></div>
+      <div class="kv"><span class="k">From all-time high</span><span class="v" id="r-ath">…</span></div>
+      <div class="kv"><span class="k">Dual Momentum</span><span class="v" id="r-mom">…</span></div>
+      <div class="kv"><span class="k">Blood zone (−70/−80%)</span><span class="v" id="r-blood">…</span></div>
+      <div class="kv"><span class="k">Derived blood zone (clock)</span><span class="v" id="r-blood2">…</span></div>
+      <div class="kv"><span class="k">Golden zone (next top)</span><span class="v" id="r-gold">…</span></div>
+      <div class="kv"><span class="k">Days since the top</span><span class="v" id="r-top">…</span></div>
+      <div class="kv"><span class="k">Days since halving</span><span class="v" id="r-halv">…</span></div>
+      <div class="kv"><span class="k">Through the 4-year cycle</span><span class="v" id="r-pct">…</span></div>
+      <div class="kv"><span class="k">Fear &amp; Greed</span><span class="v" id="r-fear">…</span></div>
+      <div class="kv"><span class="k">Long share (Bitfinex)</span><span class="v" id="r-energy">…</span></div>
+      <div class="small" id="r-src" style="margin-top:8px"></div>
+    </div>
+  </div>
+
+  <h2>₿ CRYPTO</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>BITCOIN NOW</h3>
+      <div class="price-row"><span class="big-num" id="c-price">…</span><span id="c-chg" style="font-size:24px;font-weight:700"></span></div>
+      <div class="kv"><span class="k">Canonical cycle</span><span class="v" id="c-cycle">…</span></div>
+      <div class="kv"><span class="k">Phase</span><span class="v" id="c-phase">…</span></div>
+      <div class="kv"><span class="k">Dec 5 low $40,782</span><span class="v" id="c-low">…</span></div>
+      <div class="kv"><span class="k">Confirms at</span><span class="v" id="c-confirm">$53,017</span></div>
+      <div class="kv"><span class="k">Structure</span><span class="v" id="c-struct" style="font-size:18px">…</span></div>
+      <div class="small" style="margin-top:8px">Canonical: halving Apr 20 2024. Prior bear lows came on day 777, 889 and 924 after the halving. Bottom confirmed only by a close/print at $53,017 (+30% from the Dec 5 low), per Market X-Ray Dec 30.</div>
+    </div>
+  </div>
+
+  <h2>🧭 BOT CALLS</h2>
+  <div class="grid bots" id="bots"></div>
+
+  <div class="foot">Refreshes on its own every 5 minutes. Rings data: Nevada clock, pushed to GitHub every 20 min. Prices: Coinbase public data. Built Dec 31 2026.</div>
+</div>
+
+<script>
+const ATH_FALLBACK = 124728;
+const LOW_DEC5 = 40782, CONFIRM = 53017;
+// Bot calls: latest written outputs found on Dec 31 2026. Dated, never invented.
+const BOTS = [
+  {name:"Capital Signal · BTC cycle watch", call:"WAIT IN CASH", tone:"y", why:"56th straight daily close below the $79,676 cycle low. No new entry signal. Bar Dec 30.", src:"signal_state/btc_cycle_watch · run Dec 30, 5:30 PM PT"},
+  {name:"Market X-Ray · liquidation-hunt bot test", call:"NO EDGE — skip it", tone:"r", why:"All 3 versions lost money out of sample. Random entries did better. Research only.", src:"market-xray/liq_hunt report · Dec 30"},
+  {name:"DR BIAS Guard", call:"not connected", tone:"nc", why:"No current GREEN/RED rating found.", src:"Dec 30"},
+  {name:"BTC Threat Desk", call:"not connected", tone:"nc", why:"Last watch-log entry is Dec 16. No newer output reachable.", src:"btc-threat-desk/watch-log.md"}
+];
+const $ = id => document.getElementById(id);
+const usd = (n, d=0) => n==null || !isFinite(n) ? "—" : "$" + Number(n).toLocaleString("en-US", {maximumFractionDigits:d, minimumFractionDigits:d});
+const pct = (n, d=1) => (n>0?"+":"") + n.toFixed(d) + "%";
+const nc = el => { el.textContent = "not connected"; el.className = "v nc"; };
+
+async function getJSON(url, ms=15000) {
+  const c = new AbortController(); const t = setTimeout(()=>c.abort(), ms);
+  try { const r = await fetch(url + (url.includes("?")?"&":"?") + "_=" + Date.now(), {signal:c.signal, cache:"no-store"}); if(!r.ok) throw new Error(r.status); return await r.json(); }
+  finally { clearTimeout(t); }
+}
+
+async function dailyCloses() {
+  // Coinbase daily candles: [time, low, high, open, close, volume], newest first
+  const d = await getJSON("https://api.exchange.coinbase.com/products/BTC-USD/candles?granularity=86400");
+  return d.slice().sort((a,b)=>a[0]-b[0]).map(x=>({t:x[0], low:x[1], high:x[2], close:x[4]}));
+}
+
+function dualMomentum(closes) {
+  const c = closes.map(x=>x.close); const n = c.length;
+  if (n < 66) return {state:0, roc20:null, roc60:null};
+  const roc = (i,k) => (c[i]/c[i-k]-1)*100;
+  let bull=0, bear=0;
+  for (let j=0;j<5;j++){ const i=n-1-j; const a=roc(i,20), b=roc(i,60); if(a>0&&b>0) bull++; if(a<0&&b<0) bear++; }
+  return {state: bull>=5 ? 1 : bear>=5 ? -1 : 0, roc20: roc(n-1,20), roc60: roc(n-1,60)};
+}
+
+function drawRings(S) {
+  const cv = $("rings"), ctx = cv.getContext("2d");
+  const w = cv.width, h = cv.height, cx = w/2, cy = h/2;
+  ctx.fillStyle = "#0a0a0f"; ctx.fillRect(0,0,w,h);
+  if (!S.ath || !S.price) { ctx.fillStyle="#a7a7b8"; ctx.font="40px sans-serif"; ctx.textAlign="center"; ctx.fillText("not connected", cx, cy); return; }
+  const blood = [S.ath*0.20, S.ath*0.30], gold = [S.ath*1.5, S.ath*2.5];
+  const pMin = blood[0]*0.7, pMax = gold[1]*1.2, minR = 70, maxR = w*0.44;
+  const lm = p => { const a=Math.log(pMin), b=Math.log(pMax); return minR + (Math.log(p)-a)/(b-a)*(maxR-minR); };
+  const ring = (r, col, lw, dash) => { ctx.beginPath(); ctx.arc(cx,cy,r,0,Math.PI*2); ctx.strokeStyle=col; ctx.lineWidth=lw; ctx.setLineDash(dash||[]); ctx.stroke(); ctx.setLineDash([]); };
+  const band = (r1, r2, fill, stroke) => { ctx.beginPath(); ctx.arc(cx,cy,(r1+r2)/2,0,Math.PI*2); ctx.strokeStyle=fill; ctx.lineWidth=Math.abs(r2-r1); ctx.stroke(); ring(r1, stroke, 2); ring(r2, stroke, 2); };
+  const label = (x, y, t, col, size, bold) => { ctx.font = (bold?"bold ":"") + size + "px -apple-system, Helvetica, Arial"; ctx.fillStyle=col; ctx.textAlign="center"; ctx.textBaseline="middle"; ctx.fillText(t, x, y); };
+  band(lm(blood[0]), lm(blood[1]), "rgba(255,23,68,0.16)", "rgba(255,23,68,0.7)");
+  band(lm(gold[0]), lm(gold[1]), "rgba(255,215,0,0.10)", "rgba(255,215,0,0.6)");
+  ring(lm(S.ath), "rgba(255,255,255,0.6)", 3, [12,8]);
+  label(cx, cy - lm(S.ath) - 22, "ATH " + usd(S.ath), "rgba(255,255,255,0.8)", 26);
+  const col = S.mom === -1 ? "#FF1744" : "#00E676";
+  const rL = lm(S.price);
+  ctx.shadowColor = col; ctx.shadowBlur = 30; ring(rL, col, 8); ctx.shadowBlur = 0;
+  label(cx, cy + rL + 30, usd(S.price), col, 40, true);
+  label(cx, cy + (lm(blood[0])+lm(blood[1]))/2 - 16, "BLOOD ZONE", "rgba(255,23,68,0.9)", 24, true);
+  label(cx, cy + (lm(blood[0])+lm(blood[1]))/2 + 16, usd(blood[0]) + " – " + usd(blood[1]), "rgba(255,23,68,0.75)", 22);
+  label(cx, cy - (lm(gold[0])+lm(gold[1]))/2 - 16, "GOLDEN ZONE", "rgba(255,215,0,0.9)", 24, true);
+  label(cx, cy - (lm(gold[0])+lm(gold[1]))/2 + 16, usd(gold[0]) + " – " + usd(gold[1]), "rgba(255,215,0,0.7)", 22);
+  label(cx, cy - 18, "BUY THE BLOOD", "rgba(255,255,255,0.28)", 22, true);
+  label(cx, cy + 18, "SELL THE GOLD", "rgba(255,255,255,0.28)", 22, true);
+}
+
+async function load() {
+  const now = new Date();
+  let clock=null, tick=null, candles=null, feed=null;
+  await Promise.all([
+    getJSON("https://raw.githubusercontent.com/soullight/btc-rings/main/clock-data.json").then(d=>clock=d).catch(()=>{}),
+    getJSON("https://api.exchange.coinbase.com/products/BTC-USD/ticker").then(d=>tick=d).catch(()=>{}),
+    dailyCloses().then(d=>candles=d).catch(()=>{}),
+    getJSON("https://soullight.github.io/btc-rings/signal-history.json").then(d=>feed=Array.isArray(d)?d[d.length-1]:null).catch(()=>{})
+
+  ]);
+
+  const price = tick ? Number(tick.price) : (clock ? clock.price : null);
+  const ath = clock && clock.ring_ath ? clock.ring_ath : ATH_FALLBACK;
+  const mom = candles ? dualMomentum(candles) : {state:null, roc20:null, roc60:null};
+
+  // RINGS
+  drawRings({ath, price, mom: mom.state});
+  if (price) { $("r-price").textContent = usd(price); $("r-price").className="v"; } else nc($("r-price"));
+  if (price && ath) { const p=(price/ath-1)*100; $("r-ath").textContent = pct(p) + " (ATH " + usd(ath) + ")"; $("r-ath").className="v"; } else nc($("r-ath"));
+  if (mom.state === null) nc($("r-mom")); else { const t = mom.state===1 ? "BULLISH" : mom.state===-1 ? "BEARISH" : "MIXED"; $("r-mom").innerHTML = '<span class="pill ' + (mom.state===1?"g":mom.state===-1?"r":"m") + '">' + t + '</span> <span class="small">20D ' + pct(mom.roc20) + ' · 60D ' + pct(mom.roc60) + '</span>'; $("r-mom").className="v"; }
+  const bl = [ath*0.2, ath*0.3];
+  $("r-blood").textContent = usd(bl[0]) + " – " + usd(bl[1]) + (price ? (price<=bl[1] && price>=bl[0] ? " · IN IT" : " · " + (price > bl[1] ? pct((price/bl[1]-1)*100,0) + " above it" : pct((bl[0]/price-1)*100,0) + " to its floor")) : "");
+  if (clock && clock.blood_zone) { $("r-blood2").textContent = usd(clock.blood_zone[0]) + " – " + usd(clock.blood_zone[1]) + (clock.in_blood_zone ? " · IN IT" : ""); $("r-blood2").className="v"; } else nc($("r-blood2"));
+  $("r-gold").textContent = usd(ath*1.5) + " – " + usd(ath*2.5); $("r-gold").className="v gold";
+  if (clock && clock.cycle) {
+    $("r-top").textContent = clock.cycle.days_since_top; $("r-halv").textContent = clock.cycle.days_since_halving; $("r-pct").textContent = clock.cycle.pct_through_4yr + "%";
+    $("r-fear").textContent = clock.fear + " · " + clock.fear_label;
+    const age = Math.round((Date.now() - new Date(clock.ts).getTime())/60000);
+    $("r-src").textContent = "Cycle counts from the Nevada rings clock, updated " + age + " min ago" + (clock.data_quality && clock.data_quality!=="OK" ? " · clock data " + clock.data_quality.toLowerCase() + " (" + (clock.missing_required||[]).join(", ") + " missing)" : "");
+  } else { ["r-top","r-halv","r-pct","r-fear"].forEach(id=>nc($(id))); $("r-src").textContent = "Rings clock not connected."; }
+  if (clock && clock.long_share_pct != null) { $("r-energy").textContent = clock.long_share_pct + "% long · funding " + (clock.funding_apr ?? "—") + "% APR"; $("r-energy").className="v"; } else nc($("r-energy"));
+
+  // CRYPTO
+  if (price) { $("c-price").textContent = usd(price); } else { $("c-price").textContent = "not connected"; $("c-price").className="big-num nc"; }
+  if (candles && candles.length > 2) { const prev = candles[candles.length-2].close; const ch = (price/prev-1)*100; $("c-chg").textContent = pct(ch) + " vs yesterday's close"; $("c-chg").className = ch>=0 ? "g" : "r"; }
+  const halv = new Date(Date.UTC(2024,3,20)); const dayN = clock && clock.cycle ? clock.cycle.days_since_halving : Math.floor((Date.now()-halv.getTime())/86400000);
+  $("c-cycle").textContent = "Day " + dayN + " after the halving";
+  $("c-phase").innerHTML = '<span class="pill y">BEAR · BOTTOM ZONE</span>';
+  if (price) { const up = (price/LOW_DEC5-1)*100; const conf = price >= CONFIRM; $("c-low").innerHTML = conf ? '<span class="g">confirmed</span>' : '<span class="y">unconfirmed</span> · price is ' + pct(up,0) + ' above it'; }
+  if (candles && candles.length >= 200 && price) { let s=0; for (let i=candles.length-200;i<candles.length;i++) s+=candles[i].close; const ma=s/200; const below = price < ma; $("c-struct").innerHTML = '<span class="' + (below?"r":"g") + '">' + (below ? "Below" : "Above") + ' the 200-day line</span> <span class="small">(' + usd(ma) + ')</span>'; $("c-struct").className="v"; } else nc($("c-struct"));
+
+  // HEADLINE
+  const momTxt = mom.state===1 ? "Dual Momentum bullish" : mom.state===-1 ? "Dual Momentum bearish" : mom.state===0 ? "Dual Momentum mixed" : "";
+  if (price) {
+    $("hl-main").textContent = "BTC " + usd(price) + " · bottom zone, day " + dayN + " after the halving";
+    $("hl-sub").textContent = pct((price/ath-1)*100,0) + " from the ATH · Dec 5 low " + (price>=CONFIRM ? "confirmed" : "not confirmed yet (needs $53,017)") + (momTxt ? " · " + momTxt : "") + " · Capital Signal: WAIT IN CASH";
+  } else { $("hl-main").textContent = "Price not connected"; $("hl-sub").textContent = ""; }
+
+  // BOTS
+  $("bots").innerHTML = BOTS.map(b => '<div class="card bot"><div class="name">' + b.name + '</div><div class="call ' + b.tone + '">' + b.call + '</div><div class="why">' + b.why + '</div><div class="src">' + b.src + '</div></div>').join("");
+
+  $("stamp").textContent = "Updated " + now.toLocaleString("en-US", {weekday:"short", month:"short", day:"numeric", hour:"numeric", minute:"2-digit"}) + " PT";
+}
+load();
+setInterval(load, 5*60*1000);
+document.addEventListener("visibilitychange", () => { if (!document.hidden) load(); });
+</script>
+</body>
+</html>
