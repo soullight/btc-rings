@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-31T05:20:01+00:00",
+ "ts": "2026-12-31T05:40:01+00:00",
  "ring_ath": 124728,
  "cycle": {
   "today": "2026-12-31",
@@ -51,21 +51,21 @@
   "leverage": "bitfinex",
   "chain": "FAIL"
  },
- "price": 51294.0,
- "chg24h": 5.275,
- "vol24h": 26077.94322,
- "price_kraken": 51231.5,
- "price_spread_bps": 12.2,
+ "price": 51269.68,
+ "chg24h": 5.469,
+ "vol24h": 25450.98163,
+ "price_kraken": 51202.1,
+ "price_spread_bps": 13.2,
  "longs": 93462,
- "shorts": 146,
+ "shorts": 147,
  "funding_apr": 0,
  "fear": 19,
  "fear_label": "Extreme Fear",
  "ibit": 27.3,
- "ibit_ratio": 0.00053223,
+ "ibit_ratio": 0.00053248,
  "blood": {
   "ath": 124728,
-  "spot": 51221,
+  "spot": 51215,
   "days_out": -70,
   "methods": {
    "200w_ma": {
@@ -177,7 +177,7 @@
  "ladder": [
   {
    "btc": 50000,
-   "ibit": 26.61,
+   "ibit": 26.62,
    "amount": 300000,
    "shares": 10608,
    "note": null,
@@ -187,7 +187,7 @@
   },
   {
    "btc": 44000,
-   "ibit": 23.42,
+   "ibit": 23.43,
    "amount": 300000,
    "shares": 12053,
    "note": null,
@@ -207,7 +207,7 @@
   },
   {
    "btc": 34478,
-   "ibit": 18.35,
+   "ibit": 18.36,
    "amount": 500000,
    "shares": 25641,
    "note": "his existing order",
@@ -222,12 +222,12 @@
    "shares": 28329,
    "note": "ring base target",
    "pct_from_ath": -75,
-   "pct_from_here": -39.2,
+   "pct_from_here": -39.1,
    "hit": false
   },
   {
    "btc": 28000,
-   "ibit": 14.9,
+   "ibit": 14.91,
    "amount": 400000,
    "shares": 25253,
    "note": null,
@@ -242,7 +242,7 @@
    "shares": 21216,
    "note": null,
    "pct_from_ath": -80,
-   "pct_from_here": -51.3,
+   "pct_from_here": -51.2,
    "hit": false
   },
   {
@@ -263,7 +263,7 @@
   "source": "engine2_plan.json (LOCKED 2026-08-07)"
  },
  "pct_from_ath": -58.9,
- "ls_ratio": 640,
+ "ls_ratio": 636,
  "long_share_pct": 99.8,
  "missing_required": [
   "mempool_tx",
@@ -272,12 +272,6 @@
  "quality_issues": [],
  "data_quality": "INCOMPLETE",
  "history": [
-  {
-   "ts": "2026-11-01T05:40:02+00:00",
-   "p": 77829.16,
-   "ls": 445.0,
-   "f": 34
-  },
   {
    "ts": "2026-11-01T06:00:01+00:00",
    "p": 77922.0,
@@ -26191,7 +26185,13 @@
    "p": 51294.0,
    "ls": 640.0,
    "f": 19
+  },
+  {
+   "ts": "2026-12-31T05:40:01+00:00",
+   "p": 51269.68,
+   "ls": 636.0,
+   "f": 19
   }
  ],
- "db_rows": 10479
+ "db_rows": 10480
 }
